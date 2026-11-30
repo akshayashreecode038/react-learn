@@ -1,0 +1,8 @@
+// Copy this into src/App.jsx to display one program.
+import Program1 from "./Program1";
+
+function App() {
+  return <Program1 />;
+}
+
+export default App;
