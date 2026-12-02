@@ -1,4 +1,4 @@
-# Basic React Programs
+# Basic React Programs simply practising ...
 
 A beginner-friendly collection of 15 separate React components.
 
